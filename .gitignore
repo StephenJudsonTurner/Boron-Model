@@ -1,0 +1,14 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebook checkpoints and editor settings
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
