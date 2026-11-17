@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+matplotlib
+brokenaxes==0.6.2
+xlrd
+openpyxl

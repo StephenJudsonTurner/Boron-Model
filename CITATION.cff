@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Slab dehydration and boron isotope model for 'Deep focusing of slab liquids controls volcanic arc structure'"
+type: software
+doi: 10.5281/zenodo.24323624
+license: CC-BY-4.0
+authors:
+  - family-names: Turner
+    given-names: Stephen J.
+preferred-citation:
+  type: article
+  title: "Deep focusing of slab liquids controls volcanic arc structure"
+  authors:
+    - family-names: Turner
+      given-names: Stephen J.
+    - family-names: Savov
+      given-names: Ivan P.
+    - family-names: Mather
+      given-names: Tamsin A.
+    - family-names: Katz
+      given-names: Richard F.
+    - family-names: Rees Jones
+      given-names: David W.
+    - family-names: Pyle
+      given-names: David M.
+    - family-names: De Hoog
+      given-names: Cees-Jan
+    - family-names: Watt
+      given-names: Sebastian F. L.
